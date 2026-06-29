@@ -1,0 +1,25 @@
+# Raw and processed datasets should not be uploaded to GitHub
+data/raw/
+data/processed/
+
+# Large dataset files
+*.zip
+*.feather
+*.csv
+*.xlsx
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
